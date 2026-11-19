@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gold Savings Scheme · Rajdip Bangles, Vadodara</title>
+  <meta name="description" content="Save a fixed amount every month with the Rajdip Bangles gold savings scheme and get a bonus instalment when you buy jewellery.">
+  <meta name="theme-color" content="#faf5ea">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Gold Savings Scheme · Rajdip Bangles">
+  <meta property="og:image" content="assets/images/cat-coins.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Hind+Vadodara:wght@400;500&family=Noto+Serif+Gujarati:wght@500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("rb-lang")==="gu")document.documentElement.lang="gu"}catch(e){}</script>
+</head>
+<body data-page="scheme">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero__inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">/</span><span data-i18n="nav.scheme">Gold Scheme</span></nav>
+        <span class="eyebrow eyebrow--center" data-i18n="gs.eyebrow">Gold savings scheme</span>
+        <h1 class="h-1" data-i18n="gs.title">Save a little every month.<br><em>Wear gold</em> at the end of it.</h1>
+        <p class="lead"><span data-i18n="gs.lead1">Pay a fixed instalment for</span> <b data-scheme="months">11</b> <span data-i18n="gs.lead2">months and we add a bonus instalment. Use the full amount on any jewellery from Rajdip Bangles.</span></p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn--wa" data-link="whatsapp" data-msg="Hello Rajdip Bangles, I would like to join the gold savings scheme."><i data-icon="whatsapp"></i><span data-i18n="gs.join">Join on WhatsApp</span></a>
+          <a class="btn btn--ghost" href="#calc"><span data-i18n="gs.calcLink">Calculate your savings</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="scheme-steps">
+          <div class="scheme-step" data-reveal style="--d:0s"><span class="scheme-step__no">01</span><h3 data-i18n="gs.s1t">Enrol</h3><p><span data-i18n="gs.s1a">Choose a monthly amount from</span> <b data-scheme="min">₹1,000</b>. <span data-i18n="gs.s1b">Enrol at the showroom or start on WhatsApp.</span></p></div>
+          <div class="scheme-step" data-reveal style="--d:.1s"><span class="scheme-step__no">02</span><h3 data-i18n="gs.s2t">Pay monthly</h3><p><span data-i18n="gs.s2a">Pay the same amount for</span> <b data-scheme="months">11</b> <span data-i18n="gs.s2b">months — by cash, UPI or bank transfer.</span></p></div>
+          <div class="scheme-step" data-reveal style="--d:.2s"><span class="scheme-step__no">03</span><h3 data-i18n="gs.s3t">Redeem with a bonus</h3><p data-i18n="gs.s3">At maturity we add our bonus instalment. Buy any jewellery you like with the total.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="section dark" id="calc">
+      <div class="wrap">
+        <div class="section-head section-head--center" data-reveal style="position:relative">
+          <span class="eyebrow eyebrow--center" data-i18n="gs.c.eyebrow">Savings calculator</span>
+          <h2 class="h-2" data-i18n="gs.c.title">See what your savings <em>become</em></h2>
+        </div>
+        <div class="calc" data-reveal>
+          <div class="calc__input">
+            <label for="amt" data-i18n="gs.c.label">Monthly instalment</label>
+            <div class="calc__amount"><span>₹</span><input id="amt" type="number" inputmode="numeric" step="500"></div>
+            <input id="amt-range" type="range" step="500" aria-label="Monthly instalment">
+            <div class="calc__presets" id="presets"></div>
+          </div>
+          <div class="calc__out" aria-live="polite">
+            <div class="calc__row"><span><span data-i18n="gs.c.you">You pay</span> (<span id="o-months"></span>)</span><b id="o-paid">—</b></div>
+            <div class="calc__row calc__row--bonus"><span data-i18n="gs.c.bonus">Our bonus</span><b id="o-bonus">—</b></div>
+            <div class="calc__total"><span data-i18n="gs.c.total">Total to spend on jewellery</span><strong id="o-total">—</strong></div>
+            <p class="calc__grams" id="o-grams"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap story">
+        <div class="story__copy">
+          <span class="eyebrow" data-reveal data-i18n="gs.b.eyebrow">Why families love it</span>
+          <h2 class="h-2" data-reveal data-i18n="gs.b.title">Plan ahead for <em>weddings & festivals</em></h2>
+          <ul class="ticks ticks--light" data-reveal>
+            <li><i data-icon="check"></i><span data-i18n="gs.b1">Spread a big purchase into small monthly amounts</span></li>
+            <li><i data-icon="check"></i><span data-i18n="gs.b2">A bonus instalment from us at the end</span></li>
+            <li><i data-icon="check"></i><span data-i18n="gs.b3">Redeem on any design — bangles, rings, coins or a custom piece</span></li>
+            <li><i data-icon="check"></i><span data-i18n="gs.b4">You choose the amount that suits your budget</span></li>
+          </ul>
+          <p class="placeholder-note" data-reveal data-i18n="gs.terms">Terms shown here are an example. Final scheme terms are confirmed at the showroom.</p>
+        </div>
+        <div class="story__media" data-reveal>
+          <div class="arch-frame"><div class="arch"><img src="assets/images/bridal.jpg" alt="Bridal gold bangles" loading="lazy" width="1400" height="934"></div></div>
+          <div class="tall"><img src="assets/images/cat-coins.jpg" alt="Gold coins and bars" loading="lazy" width="900" height="600"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow eyebrow--center">FAQ</span>
+          <h2 class="h-2" data-i18n="gs.faq.title">Questions, <em>answered</em></h2>
+        </div>
+        <div class="faq" data-reveal>
+          <details><summary data-i18n="gs.q1">Who can join?</summary><p data-i18n="gs.a1">Anyone. Visit the showroom with an ID proof, or message us on WhatsApp and we'll guide you.</p></details>
+          <details><summary data-i18n="gs.q2">What if I miss a month?</summary><p data-i18n="gs.a2">Talk to us — we'll help you catch up. Missed instalments may delay maturity or affect the bonus.</p></details>
+          <details><summary data-i18n="gs.q3">What can I buy at the end?</summary><p data-i18n="gs.a3">Any jewellery from Rajdip Bangles — bangles, rings, diamond pieces, men's jewellery or a custom design.</p></details>
+          <details><summary data-i18n="gs.q4">Is the gold rate fixed when I join?</summary><p data-i18n="gs.a4">In this plan you save an amount, not grams. Jewellery is billed at the gold rate on the day you buy.</p></details>
+          <details><summary data-i18n="gs.q5">Can I run more than one plan?</summary><p data-i18n="gs.a5">Yes — many families run one plan per occasion. Each plan is tracked separately.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap cta-band" data-reveal>
+        <div class="ornament"><i></i></div>
+        <h2 class="h-2" data-i18n="gs.cta.title">Start your plan <em>this month</em></h2>
+        <div class="btn-row">
+          <a class="btn btn--wa" data-link="whatsapp" data-msg="Hello Rajdip Bangles, I would like to join the gold savings scheme."><i data-icon="whatsapp"></i><span data-i18n="gs.join">Join on WhatsApp</span></a>
+          <a class="btn btn--ghost" data-link="call"><i data-icon="phone"></i><span data-i18n="visit.call">Call now</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/scheme.js"></script>
+</body>
+</html>

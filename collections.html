@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Collections · Rajdip Bangles, Vadodara</title>
+  <meta name="description" content="Browse CNC-crafted gold and silver bangles, rings, diamond jewellery, coins and men's jewellery from Rajdip Bangles, Mandvi, Vadodara.">
+  <meta name="theme-color" content="#faf5ea">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Collections · Rajdip Bangles">
+  <meta property="og:image" content="assets/images/cat-bangles.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Hind+Vadodara:wght@400;500&family=Noto+Serif+Gujarati:wght@500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("rb-lang")==="gu")document.documentElement.lang="gu"}catch(e){}</script>
+</head>
+<body data-page="collections">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero__inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">/</span><span data-i18n="nav.collections">Collections</span></nav>
+        <h1 class="h-1" data-i18n="col.title">Our <em>collections</em></h1>
+        <p class="lead" data-i18n="col.lead">Every piece here is made in our Mandvi workshop. Prices follow the daily gold rate — tap any piece to enquire on WhatsApp or call us.</p>
+        <div class="ornament"><i></i></div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="wrap toolbar__inner">
+        <div class="chips" id="cat-chips" role="group" aria-label="Category"></div>
+        <div class="filters">
+          <label class="select"><span class="visually-hidden">Metal</span><select id="f-metal"></select></label>
+          <label class="select"><span class="visually-hidden">Purity</span><select id="f-purity"></select></label>
+          <label class="select"><span class="visually-hidden">Sort</span><select id="f-sort"></select></label>
+        </div>
+      </div>
+    </div>
+
+    <section class="wrap" style="padding-bottom:var(--section)">
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <div class="grid-products" id="grid"></div>
+      <div class="empty" id="empty" hidden>
+        <div class="ornament"><i></i></div>
+        <h2 class="h-3" data-i18n="col.emptyT">Nothing matches those filters</h2>
+        <p class="muted" data-i18n="col.empty">Try another metal or purity — or ask us to make it for you.</p>
+        <button class="btn btn--ghost" type="button" id="reset" data-i18n="col.reset">Clear filters</button>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap cta-band" data-reveal>
+        <span class="eyebrow eyebrow--center" data-i18n="col.ctaE">Made to order</span>
+        <h2 class="h-2" data-i18n="col.ctaT">Don't see <em>exactly</em> what you want?</h2>
+        <p class="lead" data-i18n="col.ctaL">Send us a photo, a sketch or just an idea on WhatsApp. We'll design it, cut it on our CNC and finish it by hand.</p>
+        <div class="btn-row">
+          <a class="btn btn--wa" data-link="whatsapp" data-msg="Hello Rajdip Bangles, I would like a custom design made. Here is my idea:"><i data-icon="whatsapp"></i><span data-i18n="col.ctaB1">Share your idea</span></a>
+          <a class="btn btn--ghost" data-link="call"><i data-icon="phone"></i><span data-i18n="visit.call">Call now</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/collections.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact & Visit · Rajdip Bangles, Mandvi, Vadodara</title>
+  <meta name="description" content="Visit Rajdip Bangles at F-4, Jani Seri, Ghadiyali Pole, Mandvi, Vadodara. Call or WhatsApp +91 98240 88931. Open Tue–Sun 9 AM–9 PM, Mon 10 AM–8 PM.">
+  <meta name="theme-color" content="#faf5ea">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Contact · Rajdip Bangles">
+  <meta property="og:image" content="assets/images/store-display.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Hind+Vadodara:wght@400;500&family=Noto+Serif+Gujarati:wght@500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("rb-lang")==="gu")document.documentElement.lang="gu"}catch(e){}</script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero__inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">/</span><span data-i18n="nav.contact">Contact</span></nav>
+        <h1 class="h-1" data-i18n="ct.title">We'd love to <em>see you</em></h1>
+        <p class="lead" data-i18n="ct.lead">Visit the showroom in Mandvi, call us, or send a message on WhatsApp — we usually reply within the hour during opening times.</p>
+        <span class="open-pill" data-open-status></span>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding-bottom:clamp(48px,6vw,80px)">
+      <div class="contact-cards" data-reveal>
+        <a class="contact-card" data-link="call"><i data-icon="phone"></i><strong data-i18n="ct.call">Call</strong><span data-fill="phone"></span></a>
+        <a class="contact-card" data-link="whatsapp"><i data-icon="whatsapp"></i><strong>WhatsApp</strong><span data-i18n="ct.chat">Chat with us</span></a>
+        <a class="contact-card" data-link="map"><i data-icon="pin"></i><strong data-i18n="ct.visit">Visit</strong><span data-i18n="ct.area">Ghadiyali Pole, Mandvi</span></a>
+        <a class="contact-card" data-link="instagram"><i data-icon="instagram"></i><strong>Instagram</strong><span data-fill="insta"></span></a>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap contact-grid">
+        <div style="display:grid;gap:36px;align-content:start">
+          <div style="display:grid;gap:18px">
+            <span class="eyebrow" data-i18n="ct.hoursE">Opening hours</span>
+            <table class="hours"><tbody data-hours-table></tbody></table>
+          </div>
+          <div style="display:grid;gap:14px">
+            <span class="eyebrow" data-i18n="visit.addr">Address</span>
+            <p style="font-family:var(--font-display);font-size:1.5rem;line-height:1.35" data-fill="address"></p>
+            <a class="link-arrow" data-link="map" style="justify-self:start"><span data-i18n="visit.dir">Get directions</span><i data-icon="arrowUpRight"></i></a>
+          </div>
+          <div class="notice"><i data-icon="truck"></i><p data-i18n="ct.ws"><b>Jewellers & retailers:</b> for wholesale orders, choose "Jeweller / Retailer" in the form or call us directly. We supply bangles in bulk with consistent weights and quick turnaround.</p></div>
+        </div>
+
+        <form class="form" id="enquiry" novalidate data-reveal>
+          <h2 data-i18n="ct.formT">Send an <em>enquiry</em></h2>
+          <div class="field">
+            <span class="field-label" style="font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)" data-i18n="ct.iam">I am a</span>
+            <div class="segmented" role="radiogroup">
+              <input type="radio" name="who" id="who-c" value="Customer" checked><label for="who-c" data-i18n="ct.cust">Customer</label>
+              <input type="radio" name="who" id="who-r" value="Jeweller / Retailer (wholesale)"><label for="who-r" data-i18n="ct.ret">Jeweller / Retailer</label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="f-name" data-i18n="ct.name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="f-phone" data-i18n="ct.phone">Phone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="f-interest" data-i18n="ct.interest">Interested in</label><select id="f-interest" name="interest"></select></div>
+            <div class="field"><label for="f-mode" data-i18n="ct.mode">I'd prefer</label><select id="f-mode" name="mode"></select></div>
+          </div>
+          <div class="field"><label for="f-msg" data-i18n="ct.msg">Message</label><textarea id="f-msg" name="message" data-i18n-ph="ct.msgPh" placeholder="Design, size, budget, occasion…"></textarea></div>
+          <button class="btn btn--wa btn--block" type="submit"><i data-icon="whatsapp"></i><span data-i18n="ct.send">Send on WhatsApp</span></button>
+          <p class="form-note" data-i18n="ct.note">This opens WhatsApp with your message ready to send. Nothing is stored on this website.</p>
+        </form>
+      </div>
+    </section>
+
+    <div class="map-full"><iframe data-map title="Map to Rajdip Bangles" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
